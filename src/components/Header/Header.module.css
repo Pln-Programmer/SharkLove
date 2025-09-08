@@ -1,0 +1,32 @@
+.header{
+  display: flex;
+  justify-content: space-between;
+  background-color: #0E90AD;
+  box-shadow: 2px 2px 5px;
+  margin-bottom: 80px;
+}
+.menu{
+  display: flex;
+  font-size: 60px;
+  margin-top: 0;
+  margin-bottom: 0;
+  align-items: center;
+  margin-left: 5px;
+}
+.logo{
+  display: flex;
+  width: 76px;
+height: 76px;
+}
+.perfil{
+  display: flex;
+  font-size: 60px;;
+  align-items: center;
+  margin-right: 10px;
+}
+.menu:hover{
+  transform: scale(1.1);
+}
+.perfil:hover{
+  transform: scale(1.1);
+}

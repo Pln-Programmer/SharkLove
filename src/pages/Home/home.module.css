@@ -1,0 +1,101 @@
+body {
+  background-color: #f5f5f5;
+}
+.cardfilter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.inputpesquisa {
+  display: flex;
+  align-items: center;
+  border-radius: 200px;
+  border: 1px solid #b9b9b9;
+  background: #f4f4f4;
+  width: 336px;
+  height: 47px;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+.inputpesquisa form {
+  margin-left: 10px;
+}
+.inputpesquisa input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  color: rgb(0, 0, 0);
+  font-size: 0.9rem;
+  margin-left: 10px;
+}
+.Propaganda {
+  display: flex;
+  width: 315px;
+  height: 197px;
+}
+.propaganda {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.tag {
+  margin: 10px;
+  margin-left: 35px;
+  font-size: 20px;
+}
+.categorias {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px;
+  margin: 0;
+  list-style: none;
+  scrollbar-width: thin;
+}
+.categorias ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+.categorias li {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 20px;
+  background-color: #ffff;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px;
+}
+.baleia {
+  margin-right: 28px;
+}
+.tigre {
+  margin-left: 28px;
+}
+.categorias li:hover {
+  background-color: #09aced;
+}
+.adocao {
+  margin-top: 26px;
+  margin-bottom: 26px;
+  margin-left: 28px;
+  font-size: 20px;
+}
+.tubarao ul {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  list-style: none;
+  padding: 24px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.tubarao{
+  margin-bottom: 50px;
+}
+

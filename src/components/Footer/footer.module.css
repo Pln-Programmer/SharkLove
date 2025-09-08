@@ -1,0 +1,9 @@
+.footer{
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    background-color: #0E90AD;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+}

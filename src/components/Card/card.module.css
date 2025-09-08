@@ -1,0 +1,30 @@
+.container {
+  width: 247px;
+  height: 236px;
+  border-radius: 15px;
+  background-color: #d9d9d9;
+  box-shadow: 5px 5px 10px;
+}
+p {
+  padding-left: 9px;
+   overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.img {
+  display: flex;
+  width: 229px;
+  height: 129px;
+  border-radius: 15px;
+  padding: 9px;
+}
+.container ul {
+  padding: 14px 9px 0px 9px;
+  list-style: none;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.container:hover{
+  transform: scale(1.1);
+}
